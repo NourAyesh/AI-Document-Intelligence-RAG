@@ -1,4 +1,7 @@
-# Private data
+
+# ==========================================
+# PRIVATE AND CONFIDENTIAL DATA
+# ==========================================
 documents/
 uploads/
 database/
@@ -7,47 +10,190 @@ models/
 backups/
 logs/
 data/
+private/
+confidential/
+internal/
+exports/
+datasets/
+storage/
+temp/
+tmp/
 
-# Database and AI model files
+# ==========================================
+# DATABASE FILES
+# ==========================================
 *.db
+*.db-*
 *.sqlite
+*.sqlite-*
 *.sqlite3
+*.sqlite3-*
+*.sql
+*.dump
+
+# ==========================================
+# AI MODELS AND VECTOR INDEXES
+# ==========================================
 *.faiss
 *.index
 *.npy
+*.npz
 *.pkl
+*.pickle
 *.gguf
 *.safetensors
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.h5
+*.joblib
 
-# Private documents and archives
+# ==========================================
+# PRIVATE DOCUMENTS AND DATASETS
+# ==========================================
 *.pdf
+*.doc
 *.docx
+*.xls
 *.xlsx
-*.zip
+*.xlsm
+*.ppt
+*.pptx
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.feather
+*.eml
+*.msg
 
-# Secrets
+# ==========================================
+# ARCHIVES AND BACKUPS
+# ==========================================
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.tgz
+*.bak
+*.backup
+*.old
+
+# ==========================================
+# SENSITIVE JSON AND CONFIGURATION
+# ==========================================
+documents.json
+chunks.json
+validated_metrics.json
+spatial_metrics.json
+system_config.json
+service_account.json
+token.json
+tokens.json
+users.json
+chat_history.json
+audit_logs.json
+config.local.json
+
+# ==========================================
+# SECRETS AND CREDENTIALS
+# ==========================================
 .env
 .env.*
 !.env.example
 *.key
 *.pem
+*.p12
+*.pfx
+*.crt
+*.cer
 *credentials*.json
 *secrets*.json
+*service_account*.json
+secrets/
+credentials/
+.ssh/
+.aws/
+.gnupg/
+.npmrc
+.pypirc
+.netrc
 
-# Python
+# ==========================================
+# PYTHON
+# ==========================================
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 .venv/
 venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
 
-# Frontend
+# ==========================================
+# FRONTEND / NODE.JS
+# ==========================================
 node_modules/
 dist/
 build/
+coverage/
+.vite/
+.next/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-# Notebooks
+# ==========================================
+# GOOGLE COLAB AND JUPYTER NOTEBOOKS
+# ==========================================
 .ipynb_checkpoints/
 *.ipynb
 
-# Cache
+# ==========================================
+# MODEL AND APPLICATION CACHE
+# ==========================================
 .cache/
+.huggingface/
+hf_cache/
+model_cache/
+torch_cache/
+sentence_transformers_cache/
+
+# ==========================================
+# LOGS AND TEMPORARY FILES
+# ==========================================
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.pid
+*.lock.bak
+
+# ==========================================
+# IDE AND LOCAL ENVIRONMENT
+# ==========================================
+.vscode/
+.idea/
+*.iml
+.history/
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
