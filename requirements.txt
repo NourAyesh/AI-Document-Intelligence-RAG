@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+sentence-transformers
+transformers
+huggingface-hub
+llama-cpp-python
+faiss-cpu
+rank-bm25
+numpy
+pymupdf
+pypdf
+pytesseract
+Pillow
+bcrypt
+psutil
